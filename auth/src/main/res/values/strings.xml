@@ -1,0 +1,27 @@
+<resources>
+    <string name="brand_name">Aero</string>
+    <string name="online_check_in">Online check-in</string>
+    <string name="create_your_account">Create your account</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="auth_subtitle">Sign in to manage your flights and trips.</string>
+    <string name="or">OR</string>
+    <string name="name">Name</string>
+    <string name="phone">Phone</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="enter_name">Enter your name</string>
+    <string name="enter_phone">Enter your phone</string>
+    <string name="enter_email">Enter your email</string>
+    <string name="enter_password">Enter your password</string>
+    <string name="create_account">Create Account</string>
+    <string name="sign_in">Sign In</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="google_account_unavailable">Google account picker is not available on this device.</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="create_an_account">Register</string>
+    <string name="error_google_sign_in">Google Sign In failed</string>
+    <string name="error_sign_in_failed">Sign in failed</string>
+    <string name="error_registration_failed">Registration failed</string>
+    <string name="error_google_sign_in_failed">Google sign in failed</string>
+</resources>

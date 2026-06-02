@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Aero</string>
+    <string name="offline_banner">أنت غير متصل</string>
+</resources>

@@ -1,0 +1,36 @@
+<resources>
+    <string name="check_in">Check-In</string>
+    <string name="status_ok">OK</string>
+    <string name="offline_available">Available offline. Brightness will increase automatically for scanning.</string>
+    <string name="pending_sync">Pending sync</string>
+    <string name="pending_sync_message">This boarding pass is saved locally and will refresh when the connection returns.</string>
+    <string name="flight">Flight</string>
+    <string name="boarding">Boarding</string>
+    <string name="gate">Gate</string>
+    <string name="seat">Seat</string>
+    <string name="passenger">Passenger</string>
+    <string name="class_label">Class</string>
+    <string name="scan_at_gate">SCAN AT GATE</string>
+    <string name="download_pdf">Download PDF</string>
+    <string name="generating_pdf">Generating PDF...</string>
+    <string name="pdf_generated">PDF generated: %1$s</string>
+    <string name="boarding_pass_qr_code">Boarding pass QR code</string>
+    <string name="pdf_title">Aero Boarding Pass</string>
+    <string name="date">Date</string>
+    <string name="route">Route</string>
+    <string name="booking">Booking</string>
+    <string name="unassigned">Unassigned</string>
+    <string name="to_be_determined">TBD</string>
+    <string name="route_value">%1$s to %2$s</string>
+    <string name="qr_payload">QR payload: %1$s</string>
+    <string name="add_to_calendar">Add to Calendar</string>
+    <string name="calendar_title">Flight %1$s</string>
+    <string name="calendar_location">%1$s to %2$s</string>
+    <string name="calendar_description">Boarding starts at %1$s. Seat: %2$s</string>
+    <string name="calendar_unavailable">No calendar app is available on this device.</string>
+    <string name="notification_downloading_boarding_pass">Downloading boarding pass</string>
+    <string name="notification_generating_pdf">Generating PDF…</string>
+    <string name="notification_boarding_pass_downloaded">Boarding pass downloaded</string>
+    <string name="notification_saved_to_downloads">Saved to Downloads</string>
+    <string name="notification_download_failed">Download failed</string>
+</resources>

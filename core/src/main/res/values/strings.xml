@@ -1,0 +1,5 @@
+<resources>
+    <string name="cd_back">Back</string>
+    <string name="notification_default_title">Aero Update</string>
+    <string name="notification_channel_flight_updates">Aero Flight Updates</string>
+</resources>

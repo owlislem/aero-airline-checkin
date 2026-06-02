@@ -1,0 +1,5 @@
+<resources>
+    <string name="cd_back">رجوع</string>
+    <string name="notification_default_title">تحديث Aero</string>
+    <string name="notification_channel_flight_updates">تحديثات رحلات Aero</string>
+</resources>

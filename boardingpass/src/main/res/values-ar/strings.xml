@@ -1,0 +1,30 @@
+<resources>
+    <string name="check_in">تسجيل الوصول</string>
+    <string name="status_ok">تم</string>
+    <string name="offline_available">متاح دون إنترنت. سيتم رفع السطوع تلقائياً للمسح.</string>
+    <string name="pending_sync">المزامنة معلقة</string>
+    <string name="pending_sync_message">تم حفظ بطاقة الصعود محلياً وسيتم تحديثها عند عودة الاتصال.</string>
+    <string name="flight">الرحلة</string>
+    <string name="boarding">الصعود</string>
+    <string name="gate">البوابة</string>
+    <string name="seat">المقعد</string>
+    <string name="passenger">المسافر</string>
+    <string name="class_label">الدرجة</string>
+    <string name="scan_at_gate">امسح عند البوابة</string>
+    <string name="download_pdf">تنزيل PDF</string>
+    <string name="pdf_generated">تم إنشاء PDF: %1$s</string>
+    <string name="boarding_pass_qr_code">رمز QR لبطاقة الصعود</string>
+    <string name="pdf_title">بطاقة صعود Aero</string>
+    <string name="date">التاريخ</string>
+    <string name="route">المسار</string>
+    <string name="booking">الحجز</string>
+    <string name="unassigned">غير محدد</string>
+    <string name="to_be_determined">يحدد لاحقاً</string>
+    <string name="route_value">من %1$s إلى %2$s</string>
+    <string name="qr_payload">بيانات QR: %1$s</string>
+    <string name="add_to_calendar">إضافة إلى التقويم</string>
+    <string name="calendar_title">الرحلة %1$s</string>
+    <string name="calendar_location">من %1$s إلى %2$s</string>
+    <string name="calendar_description">يبدأ الصعود في %1$s. المقعد: %2$s</string>
+    <string name="calendar_unavailable">لا يوجد تطبيق تقويم متاح على هذا الجهاز.</string>
+</resources>

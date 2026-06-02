@@ -1,0 +1,24 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="17dp"
+    android:height="24dp"
+    android:viewportWidth="17"
+    android:viewportHeight="24">
+  <path
+      android:pathData="M2.333,22.167C1.692,22.167 1.142,21.938 0.685,21.481C0.228,21.024 0,20.475 0,19.833V7C0,6.358 0.228,5.809 0.685,5.352C1.142,4.895 1.692,4.667 2.333,4.667H4.667V2.333C4.667,1.692 4.895,1.142 5.352,0.685C5.809,0.228 6.358,0 7,0H9.333C9.975,0 10.524,0.228 10.981,0.685C11.438,1.142 11.667,1.692 11.667,2.333V4.667H14C14.642,4.667 15.191,4.895 15.648,5.352C16.105,5.809 16.333,6.358 16.333,7V19.833C16.333,20.475 16.105,21.024 15.648,21.481C15.191,21.938 14.642,22.167 14,22.167V22.167C14,22.497 13.888,22.774 13.665,22.998C13.441,23.222 13.164,23.333 12.833,23.333C12.503,23.333 12.226,23.222 12.002,22.998C11.778,22.774 11.667,22.497 11.667,22.167V22.167H4.667V22.167C4.667,22.497 4.555,22.774 4.331,22.998C4.108,23.222 3.831,23.333 3.5,23.333C3.169,23.333 2.892,23.222 2.669,22.998C2.445,22.774 2.333,22.497 2.333,22.167V22.167V22.167M2.333,19.833H14V19.833V19.833V7V7V7H2.333V7V7V19.833V19.833V19.833V19.833M4.667,18.667H7V8.167H4.667V18.667V18.667M9.333,18.667H11.667V8.167H9.333V18.667V18.667M7,4.667H9.333V2.333V2.333V2.333H7V2.333V2.333V4.667V4.667M8.167,13.417V13.417V13.417V13.417V13.417V13.417V13.417V13.417V13.417V13.417V13.417V13.417V13.417V13.417"
+      android:fillColor="#000613"/>
+</vector>
