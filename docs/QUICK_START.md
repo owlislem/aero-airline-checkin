@@ -8,7 +8,7 @@ Want to quickly explore the codebase? Follow these minimal steps:
 
 ### 1. Clone & Open
 ```bash
-git clone https://github.com/YOUR_USERNAME/aero-airline-checkin.git
+git clone https://github.com/owlislem/aero-airline-checkin.git
 cd aero-airline-checkin
 ```
 

@@ -12,7 +12,7 @@
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/aero-airline-checkin.git
+git clone https://github.com/owlislem/aero-airline-checkin.git
 cd aero-airline-checkin
 ```
 

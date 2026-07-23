@@ -129,4 +129,4 @@ First public release of Aero - Airline Check-in Android App.
 
 ---
 
-[1.0.0]: https://github.com/YOUR_USERNAME/aero-airline-checkin/releases/tag/v1.0.0
+[1.0.0]: https://github.com/owlislem/aero-airline-checkin/releases/tag/v1.0.0

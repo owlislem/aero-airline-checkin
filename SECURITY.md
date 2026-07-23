@@ -13,7 +13,7 @@ If you discover a security vulnerability in Aero, please report it responsibly:
 ### How to Report
 
 1. **Do NOT** open a public issue for security vulnerabilities
-2. Send details to: [your-email@example.com] (or create a private security advisory on GitHub)
+2. Create a private security advisory on GitHub or contact via GitHub
 3. Include:
    - Description of the vulnerability
    - Steps to reproduce

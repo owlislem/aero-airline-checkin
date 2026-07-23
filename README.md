@@ -165,7 +165,7 @@ Background: WorkManager syncs pending changes
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/aero-airline-checkin.git
+   git clone https://github.com/owlislem/aero-airline-checkin.git
    cd aero-airline-checkin
    ```
 
@@ -337,16 +337,15 @@ This is a portfolio project, but suggestions and feedback are welcome!
 
 ## 📧 Contact
 
-For questions or feedback, please open an issue or reach out via:
+For questions or feedback, please open an issue on GitHub:
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your Name](https://linkedin.com/in/your-profile)
+- GitHub: [@owlislem](https://github.com/owlislem)
 
 ---
 
 ## 🙏 Acknowledgments
 
-- Built as part of a Mobile Development university module
+- Developed by Islam Bouchehit as part of a Mobile Development university module
 - Backend API provided by course instructor
 - Icons and illustrations from Material Design
 
